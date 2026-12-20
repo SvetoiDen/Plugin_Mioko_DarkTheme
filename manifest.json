@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Mioko Theme Fix",
+  "version": "2.2.5",
+  "description": "Загрузка и переключение пользовательских CSS/XPath-правил для Mioko.ai. Без встроенных стилей.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://mioko.ai/*",
+    "https://*.mioko.ai/*"
+  ],
+  "action": {
+    "default_title": "Mioko Theme Fix",
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mioko.ai/*",
+        "https://*.mioko.ai/*"
+      ],
+      "js": [
+        "scripts/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mioko Theme Fix</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header>
+      <div class="logo">M</div>
+      <div>
+        <h1>Mioko Theme Fix</h1>
+        <p class="subtitle">Настройки оформления</p>
+      </div>
+    </header>
+
+    <section class="toggle-card">
+      <div>
+        <strong>Стили расширения</strong>
+        <p>Включить или отключить оформление на Mioko.ai</p>
+      </div>
+      <label class="switch" aria-label="Включить стили">
+        <input id="enabled" type="checkbox">
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <section class="file-section">
+      <h2>Пользовательский CSS</h2>
+      <p>По умолчанию оформление отсутствует. Загрузите собственный файл <code>.css</code>, чтобы применить обычные CSS-правила и блоки <code>@xpath</code>.</p>
+      <label class="file-picker" for="cssFile">
+        <span class="file-icon">↑</span>
+        <span id="fileName">Выбрать CSS-файл</span>
+        <input id="cssFile" type="file" accept=".css,text/css">
+      </label>
+      <div class="file-actions">
+        <button id="loadCss" class="primary" disabled>Загрузить и применить</button>
+        <button id="clearCss" class="secondary">Удалить файл</button>
+      </div>
+      <p id="status" class="status" role="status">Пользовательский файл не загружен.</p>
+    </section>
+
+    <footer>Версия 2.2.3 · Без встроенных стилей</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

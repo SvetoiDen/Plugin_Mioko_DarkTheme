@@ -1,0 +1,34 @@
+:root { color-scheme: dark; font-family: Arial, sans-serif; }
+* { box-sizing: border-box; }
+body { width: 340px; margin: 0; background: #171a22; color: #edf0f7; }
+.popup { padding: 18px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.logo { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 11px; background: #6578d8; font-weight: 800; font-size: 20px; }
+h1 { margin: 0; font-size: 17px; }
+.subtitle { margin: 4px 0 0; color: #9da6b8; font-size: 12px; }
+.toggle-card, .file-section { border: 1px solid #343b4b; border-radius: 12px; background: #202531; padding: 14px; }
+.toggle-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.toggle-card strong { font-size: 13px; }
+.toggle-card p, .file-section > p { margin: 6px 0 0; color: #aab2c2; font-size: 11px; line-height: 1.5; }
+.switch { position: relative; display: inline-block; flex: 0 0 42px; width: 42px; height: 24px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider { position: absolute; inset: 0; cursor: pointer; border-radius: 24px; background: #596174; transition: .2s; }
+.slider:before { content: ""; position: absolute; width: 18px; height: 18px; left: 3px; top: 3px; border-radius: 50%; background: white; transition: .2s; }
+.switch input:checked + .slider { background: #687de6; }
+.switch input:checked + .slider:before { transform: translateX(18px); }
+.file-section { margin-top: 12px; }
+h2 { margin: 0; font-size: 13px; }
+code { color: #d5dcff; background: #30384a; padding: 1px 4px; border-radius: 4px; }
+.file-picker { margin-top: 13px; min-height: 42px; display: flex; align-items: center; gap: 9px; padding: 9px 10px; border: 1px dashed #59647a; border-radius: 8px; color: #dce2f1; font-size: 12px; cursor: pointer; overflow: hidden; }
+.file-picker input { display: none; }
+.file-icon { display: grid; place-items: center; width: 23px; height: 23px; border-radius: 6px; background: #343e59; font-size: 17px; }
+#fileName { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.file-actions { display: flex; gap: 8px; margin-top: 10px; }
+button { border: 0; border-radius: 7px; padding: 9px 10px; color: white; font-size: 11px; cursor: pointer; }
+button:disabled { opacity: .4; cursor: not-allowed; }
+.primary { flex: 1; background: #6479df; }
+.secondary { background: #3a4150; }
+.status { min-height: 28px; margin-top: 10px !important; }
+.status.error { color: #ff9a9a; }
+.status.success { color: #8fdfb0; }
+footer { margin-top: 14px; text-align: center; color: #778195; font-size: 10px; }
