@@ -21,11 +21,11 @@ Chrome extension (Manifest V3) для переопределения оформ�
 
 ## Скриншоты плагина
 
-![Скриншот1](image_for_readme\photo_2026-12-20_13-37-12_2.jpg)
+![Скриншот1](image_for_readme/photo_2026-12-20_13-37-12_2.jpg)
 
-![Скриншот2](image_for_readme\photo_2026-12-20_13-37-12_3.jpg)
+![Скриншот2](image_for_readme/photo_2026-12-20_13-37-12_3.jpg)
 
-![Скриншот3](image_for_readme\photo_2026-12-20_13-37-12.jpg)
+![Скриншот3](image_for_readme/photo_2026-12-20_13-37-12.jpg)
 
 
 ## Формат пользовательского CSS
